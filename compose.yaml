@@ -1,0 +1,34 @@
+name: tan-mr-canhan
+services:
+  node:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    image: tan-hadoop:3.3.6
+    hostname: tan-node
+    init: true
+    stop_grace_period: 70s
+    command: ["/bin/bash", "/study/infra/boot.sh"]
+    ports:
+      - "127.0.0.1:9870:9870"
+      - "127.0.0.1:8088:8088"
+    volumes:
+      - .:/study
+      - hdfs_store:/home/tan/store
+      - ./infra/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./infra/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - ./infra/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
+      - ./infra/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
+    environment:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      HADOOP_HEAPSIZE_MAX: "512m"
+    healthcheck:
+      test: ["CMD", "python3", "infra/ready.py"]
+      interval: 10s
+      timeout: 8s
+      retries: 12
+      start_period: 60s
+volumes:
+  hdfs_store:
