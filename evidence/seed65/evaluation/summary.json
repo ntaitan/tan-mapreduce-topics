@@ -1,0 +1,42 @@
+{
+  "ami_between_runs": 0.3449720478074234,
+  "ari_between_runs": 0.21762794600539398,
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "matched_ids": 9112,
+  "matched_pct": 45.57595158305407,
+  "n": 19993,
+  "pca_variance_pct": [
+    3.2828199918388195,
+    2.967352025554117
+  ],
+  "proxy_counts": {
+    "android": 1175,
+    "c#": 1510,
+    "c++": 742,
+    "ios": 817,
+    "java": 1510,
+    "javascript": 1842,
+    "php": 1115,
+    "python": 1168,
+    "ruby": 277,
+    "sql": 443
+  },
+  "proxy_n": 10599,
+  "reference_tags": [
+    "android",
+    "c#",
+    "c++",
+    "ios",
+    "java",
+    "javascript",
+    "php",
+    "python",
+    "ruby",
+    "sql"
+  ],
+  "seed": 65,
+  "sha256": "306fa2b0cce765afb38cfee56b135dfe65e984790b07aed3246e5347325ae9d6",
+  "source": "https://www.kaggle.com/datasets/stackoverflow/stacksample",
+  "tagged_n": 19993,
+  "tags_sha256": "23da414be19702a835cfaed20d3ef58946575db877699e395fe52c20d73e0c06"
+}
