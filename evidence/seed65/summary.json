@@ -1,0 +1,16 @@
+{
+  "seed": 65,
+  "n": 19993,
+  "sha256": "306fa2b0cce765afb38cfee56b135dfe65e984790b07aed3246e5347325ae9d6",
+  "random_run": "main-random65",
+  "plus_run": "main-plus65",
+  "random_final_sse": 16779.285690304725,
+  "plus_final_sse": 16779.429748603834,
+  "sse_random_minus_plus": -0.14405829910901957,
+  "sse_reduction_pct_vs_random": -0.0008585484612867531,
+  "both_converged": false,
+  "random_iterations": 15,
+  "plus_iterations": 15,
+  "random_loop_seconds": 431.4180494080001,
+  "plus_loop_seconds": 482.8405029590001
+}
