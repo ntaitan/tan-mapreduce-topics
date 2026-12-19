@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://tan-node:9000</value>
+  </property>
+  <property>
+    <name>hadoop.tmp.dir</name>
+    <value>/home/tan/store/tmp</value>
+  </property>
+</configuration>
